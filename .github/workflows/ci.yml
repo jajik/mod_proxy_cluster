@@ -289,7 +289,7 @@ jobs:
         if: always()
         with:
           name: Windows logs for ${{ matrix.os }}
-          path: C:\Apache24\logs\
+          path: C:\Apache24\
           retention-days: 7
 
   tests:
