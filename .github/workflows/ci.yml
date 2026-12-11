@@ -282,9 +282,7 @@ jobs:
       - name: Run
         run: |
           Start-Process -FilePath ${{ env.HTTPD_DEV_HOME }}\bin\httpd.exe
-          netstat -ano | findstr :8090
-          Start-Sleep -Seconds 10
-          netstat -ano | findstr :8090
+          Start-Sleep -Seconds 1
           curl -v --fail --max-time 10 http://localhost:8090
           curl -v --fail --max-time 10 http://localhost:8090/mod_cluster_manager
       - name: Preserve logs
